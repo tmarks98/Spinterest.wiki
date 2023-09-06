@@ -1,1 +1,1 @@
-![db schema](https://github.com/tmarks98/Spinterest/assets/120129477/094828fd-80f3-46dd-9fac-59ea06a0e263)
+![DB schema](https://github.com/tmarks98/Spinterest/assets/120129477/a09feb5a-6d49-4796-969c-1c9ba0b30b6b)
