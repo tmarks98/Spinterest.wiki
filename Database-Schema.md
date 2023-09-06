@@ -1,1 +1,1 @@
-![](https://dbdiagram.io/d/64f7db1e02bd1c4a5e097134)
+![db schema](https://github.com/tmarks98/Spinterest/assets/120129477/094828fd-80f3-46dd-9fac-59ea06a0e263)
