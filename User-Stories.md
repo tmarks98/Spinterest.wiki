@@ -51,7 +51,7 @@
   *I want useful error messages if I forget to upload a cover image or name it.
 
 ## View Board Details ##
-* As an authenticated user, I want to be able to see a list of all pins within a board after clicking on it.
+* As an authenticated user, I want to be able to see a list of all boards on my boards page.
 
 ## Update a Board ##
 * As an authenticated user, I want to be able to edit my board by clicking an Edit button that is on the boards cover image.
