@@ -50,7 +50,7 @@
   *I want to be able to give it a name and a cover image.
   *I want useful error messages if I forget to upload a cover image or name it.
 
-## View Board Details ##
+## View Boards ##
 * As an authenticated user, I want to be able to see a list of all boards on my boards page.
 
 ## Update a Board ##
